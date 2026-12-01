@@ -1,7 +1,13 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-11-30T16:23:21.290Z",
+  "fetched_at": "2026-12-01T23:19:19.536Z",
   "items": [
+    {
+      "title": "From conversation to resolution: CodeRabbit is now in Microsoft Teams",
+      "link": "https://coderabbit.ai/blog/coderabbit-microsoft-teams",
+      "date": "2026-12-01T12:00:00.000Z",
+      "description": "CodeRabbit brings investigation and action into Microsoft Teams, helping you move from a question to work you can review without leaving the conversation."
+    },
     {
       "title": "Your Jira ticket belongs in the code review",
       "link": "https://coderabbit.ai/blog/your-jira-ticket-belongs-in-the-code-review",

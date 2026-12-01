@@ -1,7 +1,19 @@
 {
   "source": "Writesonic",
-  "fetched_at": "2026-11-30T16:23:21.290Z",
+  "fetched_at": "2026-12-01T23:19:19.536Z",
   "items": [
+    {
+      "title": "Google Search Console Now Shows AI Overview and AI Mode Clicks (How to Use It)",
+      "link": "https://writesonic.com/blog/search-console-ai-overview-clicks",
+      "date": "2026-12-02T06:00:00.000Z",
+      "description": "Google now shows clicks and CTR from AI Overviews and AI Mode in Search Console. I opened the report on one of our sites: here's what changed, what it showed, and what it can't tell you."
+    },
+    {
+      "title": "Profound Review: Is The AI Visibility Tool Worth It?",
+      "link": "https://writesonic.com/blog/profound-review",
+      "date": "2026-11-30T15:00:00.000Z",
+      "description": "Profound dropped its self-serve plans. Here's what the AI visibility platform does now, what it costs, and who should buy or skip it."
+    },
     {
       "title": "13 Best Promptwatch Alternatives For AI Visibility (2027)",
       "link": "https://writesonic.com/blog/promptwatch-alternatives",

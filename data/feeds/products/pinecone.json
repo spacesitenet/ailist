@@ -1,7 +1,13 @@
 {
   "source": "Pinecone",
-  "fetched_at": "2026-11-30T16:23:21.290Z",
+  "fetched_at": "2026-12-01T23:19:19.536Z",
   "items": [
+    {
+      "title": "Our data plane doesn't run on Postgres anymore",
+      "link": "https://www.pinecone.io/blog/postgres-to-foundationdb/",
+      "date": "2026-11-30T16:00:00.000Z",
+      "description": "Pinecone's serverless data plane went from 77 managed Postgres databases to zero. How we migrated metadata live to FoundationDB and object storage."
+    },
     {
       "title": "Pinecone now exports cost and usage data in FOCUS format",
       "link": "https://www.pinecone.io/blog/cost-usage-export/",
