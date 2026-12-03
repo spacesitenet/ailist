@@ -1,7 +1,19 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-01T23:19:19.536Z",
+  "fetched_at": "2026-12-03T04:27:30.776Z",
   "items": [
+    {
+      "title": "Evaluating OpenWiki with WikiBench",
+      "link": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
+      "date": "2026-12-02T20:32:23.000Z",
+      "description": "We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost."
+    },
+    {
+      "title": "Fine-tuning an open model on our docs agent&#39;s traces",
+      "link": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+      "date": "2026-12-02T20:31:18.000Z",
+      "description": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production."
+    },
     {
       "title": "The Agent Lake",
       "link": "https://www.langchain.com/blog/the-agent-lake",

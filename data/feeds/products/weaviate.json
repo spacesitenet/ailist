@@ -1,7 +1,13 @@
 {
   "source": "Weaviate",
-  "fetched_at": "2026-12-01T23:19:19.536Z",
+  "fetched_at": "2026-12-03T04:27:30.776Z",
   "items": [
+    {
+      "title": "Migrating embedding models in-place",
+      "link": "https://weaviate.io/blog/migrating-embeddings-in-place",
+      "date": "2026-12-02T00:00:00.000Z",
+      "description": "How to keep search quality while migrating a collection from one embedding model to another in-place, by using reference z-score fusion to merge results from both models."
+    },
     {
       "title": "Improving Developer Experience in the Age of Agents",
       "link": "https://weaviate.io/blog/developer-experience-agentic-age",

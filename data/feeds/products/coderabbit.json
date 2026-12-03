@@ -1,7 +1,13 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-12-01T23:19:19.536Z",
+  "fetched_at": "2026-12-03T04:27:30.776Z",
   "items": [
+    {
+      "title": "AI coding agents are changing the economics of code review",
+      "link": "https://coderabbit.ai/blog/ai-coding-agents-are-changing-the-economics-of-code-review",
+      "date": "2026-12-02T12:00:00.000Z",
+      "description": "In a working paper based on data from 655 firms, Harvard researchers estimated that teams opened 35.7% more pull requests per worker twelve months after adopting coding agents, while the time from su…"
+    },
     {
       "title": "From conversation to resolution: CodeRabbit is now in Microsoft Teams",
       "link": "https://coderabbit.ai/blog/coderabbit-microsoft-teams",

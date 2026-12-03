@@ -1,7 +1,13 @@
 {
   "source": "Kapwing",
-  "fetched_at": "2026-12-01T23:19:19.536Z",
+  "fetched_at": "2026-12-03T04:27:30.776Z",
   "items": [
+    {
+      "title": "How I Vibe Coded My First Website With Claude (and What I Learned)",
+      "link": "https://www.kapwing.com/blog/how-i-vibe-coded-my-first-website-with-claude-and-what-i-learned/",
+      "date": "2026-12-02T03:59:06.000Z",
+      "description": "I built my first interactive website using Claude without any coding experience. Here's how."
+    },
     {
       "title": "5 Problems to Avoid When Building an Agentic Landing Page Translation System",
       "link": "https://www.kapwing.com/blog/5-problems-to-avoid-when-building-an-agentic-landing-page-translation-system/",
