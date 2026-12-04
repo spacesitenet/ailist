@@ -1,7 +1,13 @@
 {
   "source": "Mistral AI",
-  "fetched_at": "2026-12-03T04:27:30.776Z",
+  "fetched_at": "2026-12-04T05:40:01.136Z",
   "items": [
+    {
+      "title": "Introducing Mistral Crash Dynamics.",
+      "link": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "date": "2026-12-03T12:00:09.000Z",
+      "description": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+    },
     {
       "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
       "link": "https://mistral.ai/news/keyrings-textorca-watermark/",

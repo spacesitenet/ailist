@@ -1,7 +1,13 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-03T04:27:30.776Z",
+  "fetched_at": "2026-12-04T05:40:01.136Z",
   "items": [
+    {
+      "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+      "link": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "date": "2026-12-04T02:38:29.000Z",
+      "description": "LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to p…"
+    },
     {
       "title": "Evaluating OpenWiki with WikiBench",
       "link": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
