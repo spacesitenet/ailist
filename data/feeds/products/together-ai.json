@@ -1,7 +1,13 @@
 {
   "source": "Together AI",
-  "fetched_at": "2026-12-05T13:55:48.394Z",
+  "fetched_at": "2026-12-06T14:03:54.182Z",
   "items": [
+    {
+      "title": "StepFun Step 5 API: pricing, context window and code",
+      "link": "https://www.together.ai/blog/step-5-api",
+      "date": "2026-12-05T00:00:00.000Z",
+      "description": "StepFun Step 5 API on Together AI: $1.00 per 1M input tokens, $2.70 per 1M output and a 1M-token context window. Model string, job costs and tested code."
+    },
     {
       "title": "Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language",
       "link": "https://www.together.ai/blog/distilling-kimi-into-qwen",
