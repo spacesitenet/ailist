@@ -1,7 +1,13 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-06T14:03:54.182Z",
+  "fetched_at": "2026-12-07T16:30:36.371Z",
   "items": [
+    {
+      "title": "The unreasonable effectiveness of ticketing systems for agents",
+      "link": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+      "date": "2026-12-06T22:21:11.000Z",
+      "description": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them."
+    },
     {
       "title": "Toward goal-oriented agent improvement with LangSmith Engine",
       "link": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
