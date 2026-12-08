@@ -1,7 +1,13 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-12-07T16:30:36.371Z",
+  "fetched_at": "2026-12-08T16:04:50.976Z",
   "items": [
+    {
+      "title": "Introducing the CodeRabbit v2 review harness and usage-based pricing",
+      "link": "https://coderabbit.ai/blog/v2-review-harness-usage-based-pricing-model",
+      "date": "2026-12-07T12:00:00.000Z",
+      "description": "A new review harness with deeper code reviews that catches 70% more cross-file bugs and delivers 16% higher relative recall for major issues. Usage-based pricing removes rate limits so you can ship f…"
+    },
     {
       "title": "AI coding agents are changing the economics of code review",
       "link": "https://coderabbit.ai/blog/ai-coding-agents-are-changing-the-economics-of-code-review",

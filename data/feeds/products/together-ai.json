@@ -1,7 +1,13 @@
 {
   "source": "Together AI",
-  "fetched_at": "2026-12-07T16:30:36.371Z",
+  "fetched_at": "2026-12-08T16:04:50.976Z",
   "items": [
+    {
+      "title": "Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code",
+      "link": "https://www.together.ai/blog/kimi-k3-1-pro-api",
+      "date": "2026-12-07T00:00:00.000Z",
+      "description": "Kimi K3.1 Pro API on Together AI: $2.00 per 1M input tokens, $10.00 per 1M output, 1M-token context. Job costs, tested API code and fine-tuning options."
+    },
     {
       "title": "StepFun Step 5 API: pricing, context window and code",
       "link": "https://www.together.ai/blog/step-5-api",
