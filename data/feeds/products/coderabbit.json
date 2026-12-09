@@ -1,12 +1,18 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-12-08T16:04:50.976Z",
+  "fetched_at": "2026-12-09T18:34:42.550Z",
   "items": [
     {
       "title": "Introducing the CodeRabbit v2 review harness and usage-based pricing",
       "link": "https://coderabbit.ai/blog/v2-review-harness-usage-based-pricing-model",
       "date": "2026-12-07T12:00:00.000Z",
       "description": "A new review harness with deeper code reviews that catches 70% more cross-file bugs and delivers 16% higher relative recall for major issues. Usage-based pricing removes rate limits so you can ship f…"
+    },
+    {
+      "title": "Code reviews made easy: How to improve code quality",
+      "link": "https://coderabbit.ai/blog/code-reviews-made-easy-how-to-improve-code-quality",
+      "date": "2026-12-07T00:00:00.000Z",
+      "description": "Code reviews are an essential part of the software development process. They offer numerous benefits that can greatly improve the quality and maintainability of code. In this section, we will explore…"
     },
     {
       "title": "AI coding agents are changing the economics of code review",

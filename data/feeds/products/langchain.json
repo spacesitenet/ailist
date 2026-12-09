@@ -1,7 +1,25 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-08T16:04:50.976Z",
+  "fetched_at": "2026-12-09T18:34:42.550Z",
   "items": [
+    {
+      "title": "Build persistent agents with LangSmith Managed Agents",
+      "link": "https://www.langchain.com/blog/langsmith-managed-agents",
+      "date": "2026-12-09T18:13:27.000Z",
+      "description": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted."
+    },
+    {
+      "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+      "link": "https://www.langchain.com/blog/citizen-evaluator-developer",
+      "date": "2026-12-09T11:33:07.000Z",
+      "description": "To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more."
+    },
+    {
+      "title": "Building Persistent Agents",
+      "link": "https://www.langchain.com/blog/building-persistent-agents",
+      "date": "2026-12-09T11:33:07.000Z",
+      "description": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior."
+    },
     {
       "title": "The unreasonable effectiveness of ticketing systems for agents",
       "link": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
