@@ -1,7 +1,13 @@
 {
   "source": "Weaviate",
-  "fetched_at": "2026-12-09T18:34:42.550Z",
+  "fetched_at": "2026-12-10T20:25:43.147Z",
   "items": [
+    {
+      "title": "Decision models as rerankers in Weaviate",
+      "link": "https://weaviate.io/blog/decision-models-as-rerankers-in-weaviate",
+      "date": "2026-12-10T00:00:00.000Z",
+      "description": "Weaviate's first decision model integration is live! Build a Pokédex in Weaviate that searches text, then reranks Pokémon with a Jev or OpenAI decision model."
+    },
     {
       "title": "Migrating embedding models in-place",
       "link": "https://weaviate.io/blog/migrating-embeddings-in-place",

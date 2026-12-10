@@ -1,7 +1,13 @@
 {
   "source": "Pinecone",
-  "fetched_at": "2026-12-09T18:34:42.550Z",
+  "fetched_at": "2026-12-10T20:25:43.147Z",
   "items": [
+    {
+      "title": "pg_pinecone now deploys on Dokploy and CapRover in one click",
+      "link": "https://www.pinecone.io/blog/pg-pinecone-dokploy-caprover/",
+      "date": "2026-12-10T16:00:00.000Z",
+      "description": "New pg_pinecone templates for Dokploy and CapRover deploy Postgres with Pinecone's vector search built in, using less memory than pgvector."
+    },
     {
       "title": "pg_pinecone now deploys on Render in one click",
       "link": "https://www.pinecone.io/blog/pg-pinecone-render/",
