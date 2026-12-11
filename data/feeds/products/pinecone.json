@@ -1,7 +1,13 @@
 {
   "source": "Pinecone",
-  "fetched_at": "2026-12-10T20:25:43.147Z",
+  "fetched_at": "2026-12-11T21:33:27.295Z",
   "items": [
+    {
+      "title": "Materialized writes: optimistic concurrency for bulk updates",
+      "link": "https://www.pinecone.io/blog/materialized-writes/",
+      "date": "2026-12-11T16:00:00.000Z",
+      "description": "How Pinecone speculatively pre-materializes filtered mutations to raise default write limits 4x while keeping writes atomic and in order."
+    },
     {
       "title": "pg_pinecone now deploys on Dokploy and CapRover in one click",
       "link": "https://www.pinecone.io/blog/pg-pinecone-dokploy-caprover/",
