@@ -1,7 +1,13 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-12-11T21:33:27.295Z",
+  "fetched_at": "2026-12-12T20:16:36.618Z",
   "items": [
+    {
+      "title": "GPT-6.3 Astra for code review: Should you switch?",
+      "link": "https://coderabbit.ai/blog/gpt-6-3-astra-code-review",
+      "date": "2026-12-11T08:00:00.000Z",
+      "description": "See how GPT-6.3 Astra handled code review, with recall, precision, comment counts, and timing from our evaluations."
+    },
     {
       "title": "Introducing the CodeRabbit v2 review harness and usage-based pricing",
       "link": "https://coderabbit.ai/blog/v2-review-harness-usage-based-pricing-model",

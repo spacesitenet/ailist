@@ -1,7 +1,25 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-11T21:33:27.295Z",
+  "fetched_at": "2026-12-12T20:16:36.618Z",
   "items": [
+    {
+      "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+      "link": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+      "date": "2026-12-12T18:37:13.000Z",
+      "description": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality."
+    },
+    {
+      "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+      "link": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+      "date": "2026-12-12T00:51:39.000Z",
+      "description": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals."
+    },
+    {
+      "title": "November 2026 LangChain Newsletter: Our $300M Series C and what&#39;s next for agents",
+      "link": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+      "date": "2026-12-12T00:42:46.000Z",
+      "description": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents."
+    },
     {
       "title": "Build persistent agents with LangSmith Managed Agents",
       "link": "https://www.langchain.com/blog/langsmith-managed-agents",
