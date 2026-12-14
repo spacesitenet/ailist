@@ -1,7 +1,37 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-13T19:37:15.640Z",
+  "fetched_at": "2026-12-14T21:50:09.512Z",
   "items": [
+    {
+      "title": "Debugging Deep Agents with LangSmith",
+      "link": "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith",
+      "date": "2026-12-14T21:49:59.000Z",
+      "description": "Debug deep agents with LangSmith's tracing and analysis. Analyze complex traces, optimize prompts with Polly, and improve performance."
+    },
+    {
+      "title": "The Runtime Behind Production Deep Agents",
+      "link": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
+      "date": "2026-12-14T20:46:36.000Z",
+      "description": "Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to producti…"
+    },
+    {
+      "title": "Agent Evaluation Readiness Checklist",
+      "link": "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+      "date": "2026-12-14T20:44:52.000Z",
+      "description": "A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness."
+    },
+    {
+      "title": "How we build evals for Deep Agents",
+      "link": "https://www.langchain.com/blog/how-we-build-evals-for-deep-agents",
+      "date": "2026-12-14T20:36:52.000Z",
+      "description": "Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy."
+    },
+    {
+      "title": "How we rebuilt LangSmith Chat into a persistent agent",
+      "link": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+      "date": "2026-12-14T18:19:22.000Z",
+      "description": "We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse."
+    },
     {
       "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
       "link": "https://www.langchain.com/blog/second-frontier-of-intelligence",
