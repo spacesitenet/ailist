@@ -1,0 +1,67 @@
+name: "AutoCat"
+slug: "autocat"
+description: "Free suite of 176 Solana and everyday tools: token risk checks plus PDF, image, password, QR, text and JSON utilities in the browser, 24 more commands in a Telegram bot, and a read-only MCP server for Claude, Cursor and Windsurf. No wallet, API key or account."
+website: "https://autocatsol.com/"
+year_founded: 2026
+headquarters:
+  - "South Korea"
+open_source: false
+license: null
+source_code_url: null
+rss_feed_url: null
+has_api: false
+developer_portal_url: null
+has_cli: true
+has_mcp: true
+has_sso: false
+has_saml: false
+self_signup: false
+discontinued: false
+categories:
+  - "Productivity"
+  - "Developer Platform"
+platforms:
+  - "Web"
+models:
+  -
+    delivery: "cloud"
+    free_trial: false
+    pricing_available: false
+    has_freemium: true
+    pricing: []
+stats: {}
+compliance:
+  soc2: false
+  iso27001: false
+  hipaa: false
+  cra: false
+  fedramp: false
+notes:
+  - "No account at all: the browser tools run in the page, and the MCP server is a local stdio process with no API key. The companion MCP server and autocat-scan CLI are MIT-licensed (github.com/ij8055563-wq/Autocat-mec); the site itself is not open source."
+features:
+  - "176 tools across the browser and a Telegram bot"
+  - "Solana token check: RugCheck score with its open risk flags, mint and freeze authority, LP locked, top holder, Token-2022 transfer fee"
+  - "Read-only MCP server over stdio for Claude Desktop, Cursor and Windsurf"
+  - "50 decoded Solana errors, each with what it means and the fix"
+  - "autocat-scan CLI installable with Scoop on Windows or Homebrew on macOS and Linux"
+integrations:
+  - "Claude Desktop"
+  - "Cursor"
+  - "Windsurf"
+target_audience:
+  - "Solana traders"
+  - "AI agent users"
+deployment_options:
+  - "Cloud"
+  - "Local"
+support_channels: []
+languages:
+  - "English"
+  - "Korean"
+  - "Japanese"
+  - "Chinese"
+  - "Spanish"
+  - "Vietnamese"
+  - "Indonesian"
+screenshots: []
+last_verified: "2026-12"
