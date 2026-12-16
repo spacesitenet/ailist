@@ -6,6 +6,7 @@ year_founded: 2026
 headquarters:
   - "United States"
 open_source: false
+rss_feed_url: https://studyarena.com/blog/rss.xml
 self_signup: true
 discontinued: false
 categories:
