@@ -1,7 +1,19 @@
 {
   "source": "Pinecone",
-  "fetched_at": "2026-12-14T21:50:09.512Z",
+  "fetched_at": "2026-12-16T00:50:15.245Z",
   "items": [
+    {
+      "title": "Always Warm: Disk Caching that Eliminates Cold Starts",
+      "link": "https://www.pinecone.io/blog/disk-caching-cold-starts/",
+      "date": "2026-12-15T18:00:09.000Z",
+      "description": "How Pinecone keeps object storage as the source of truth while every query reads only from memory and local NVMe SSD, with no cold starts."
+    },
+    {
+      "title": "Introducing Open Knowledge Format support in Pinecone Nexus",
+      "link": "https://www.pinecone.io/blog/nexus-okf/",
+      "date": "2026-12-15T16:00:00.000Z",
+      "description": "Pinecone Nexus now imports and exports in Open Knowledge Format, so teams can move curated knowledge between tools and deployments without rebuilding it."
+    },
     {
       "title": "Materialized writes: optimistic concurrency for bulk updates",
       "link": "https://www.pinecone.io/blog/materialized-writes/",

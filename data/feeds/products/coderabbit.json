@@ -1,7 +1,19 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-12-14T21:50:09.512Z",
+  "fetched_at": "2026-12-16T00:50:15.245Z",
   "items": [
+    {
+      "title": "From CVEs to Malware Packages: Meet Supply Chain Protection",
+      "link": "https://coderabbit.ai/blog/supply-chain-protection-in-coderabbit-secure",
+      "date": "2026-12-15T12:00:00.000Z",
+      "description": "An advisory tells you which package versions are affected, but not whether your application reaches the vulnerable code. A malicious release can land in a lockfile before any advisory exists. Supply …"
+    },
+    {
+      "title": "What 62 pull requests revealed about a malware campaign in open source",
+      "link": "https://coderabbit.ai/blog/polinrider-malware",
+      "date": "2026-12-14T12:00:00.000Z",
+      "description": "A maintainer asked for a test to go with a small bug fix. Months later, running the tests on that same PR could have triggered malware."
+    },
     {
       "title": "GPT-6.3 Astra for code review: Should you switch?",
       "link": "https://coderabbit.ai/blog/gpt-6-3-astra-code-review",
