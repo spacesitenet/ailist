@@ -1,0 +1,77 @@
+name: "Hang a Masterpiece"
+slug: "hang-a-masterpiece"
+description: "AI wall-art assistant that maps the free wall space in a photo of a room and suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, printed and framed to order."
+website: "https://hangamasterpiece.com"
+year_founded: 2026
+headquarters: []
+open_source: false
+license: null
+source_code_url: null
+rss_feed_url: null
+has_api: false
+developer_portal_url: null
+has_cli: false
+has_mcp: false
+has_sso: false
+has_saml: false
+self_signup: true
+discontinued: false
+categories:
+  - "Design"
+platforms:
+  - "Web"
+models:
+  -
+    delivery: "cloud"
+    free_trial: false
+    pricing_available: true
+    has_freemium: true
+    pricing:
+      -
+        name: "AI assistant"
+        payment_model: "free"
+        billing_basis: "flat_rate"
+        monthly: 0
+        yearly: 0
+      -
+        name: "Framed print, 30×40 cm (starting price)"
+        payment_model: "one-time"
+        billing_basis: "flat_rate"
+        monthly: null
+        yearly: null
+        price: 129
+stats: {}
+compliance:
+  soc2: false
+  iso27001: false
+  hipaa: false
+  cra: false
+  fedramp: false
+notes:
+  - "The AI assistant is free to use. Prints are paid per order: framed prints start at 129 USD / 89 EUR for 30×40 cm."
+  - "Each piece is printed to order on fine-art paper, framed and ready to hang, or on stretched canvas, in six sizes from 30×40 to 70×100 cm."
+  - "The catalogue holds about 135,000 public-domain paintings by 17,700 artists, reproduced from museum open-access images, with the holding museum credited on every page."
+  - "Delivery to the United States, Canada, the United Kingdom, France, Belgium, Switzerland, Germany, the Netherlands, Spain, Italy, Ireland and Australia."
+  - "Launched in December 2026. Facts taken from the official website in December 2026."
+features:
+  - "Upload a room photo: the AI detects furniture, colours and the free wall space"
+  - "Up to 10 suggested arrangements: artworks, sizes and frames, with gallery-wall layouts to scale"
+  - "Works with or without a photo: answer a few questions or describe your project to Alba, the AI assistant"
+  - "Preview in perspective on your own wall before ordering"
+  - "135,000 public-domain paintings from museum open-access collections, museum credited"
+  - "Printed to order on fine-art paper or canvas, framed and ready to hang"
+integrations: []
+target_audience:
+  - "People looking for art above a sofa or a bed"
+  - "People planning a gallery wall"
+  - "People choosing the frame and size of a print"
+  - "Gift givers"
+deployment_options:
+  - "Cloud"
+support_channels:
+  - "Email"
+languages:
+  - "English"
+  - "French"
+screenshots: []
+last_verified: "2026-12"
