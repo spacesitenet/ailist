@@ -1,7 +1,13 @@
 {
   "source": "Together AI",
-  "fetched_at": "2026-12-16T15:43:37.335Z",
+  "fetched_at": "2026-12-17T11:20:47.606Z",
   "items": [
+    {
+      "title": "Multi-teacher on-policy distillation (MOPD)",
+      "link": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+      "date": "2026-12-16T00:00:00.000Z",
+      "description": "We implement multi-teacher on-policy distillation on Qwen3.8-27B with one Together AI post-training resource: three GRPO experts fused into one student that scores within 1.5 points of each expert, f…"
+    },
     {
       "title": "Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code",
       "link": "https://www.together.ai/blog/kimi-k3-1-pro-api",

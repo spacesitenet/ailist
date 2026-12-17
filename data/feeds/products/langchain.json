@@ -1,7 +1,19 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-16T15:43:37.335Z",
+  "fetched_at": "2026-12-17T11:20:47.606Z",
   "items": [
+    {
+      "title": "How we built raven-1 to evaluate million-token agent trajectories",
+      "link": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+      "date": "2026-12-16T20:03:54.000Z",
+      "description": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost."
+    },
+    {
+      "title": "raven-1: a model for evaluating agent trajectories",
+      "link": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "date": "2026-12-16T18:58:50.000Z",
+      "description": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer."
+    },
     {
       "title": "Protein binder design with Deep Agents and open-weight models",
       "link": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",

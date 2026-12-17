@@ -1,7 +1,13 @@
 {
   "source": "Pinecone",
-  "fetched_at": "2026-12-16T15:43:37.335Z",
+  "fetched_at": "2026-12-17T11:20:47.606Z",
   "items": [
+    {
+      "title": "How Unblocked Scaled Search 10x for Developers and AI Agents and Made It 2x Faster for a Fortune 100 Customer with Pinecone",
+      "link": "https://www.pinecone.io/customers/unblocked/",
+      "date": "2026-12-16T00:00:00.000Z",
+      "description": "Discover how Unblocked scaled search 10x for developers and AI agents, achieved 2x faster search for a Fortune 100 customer, and reduced costs using Pinecone."
+    },
     {
       "title": "Always Warm: Disk Caching that Eliminates Cold Starts",
       "link": "https://www.pinecone.io/blog/disk-caching-cold-starts/",
