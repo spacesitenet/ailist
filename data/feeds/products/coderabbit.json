@@ -1,7 +1,13 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-12-17T11:20:47.606Z",
+  "fetched_at": "2026-12-18T10:53:18.315Z",
   "items": [
+    {
+      "title": "Engineering for Autonomous Shipping",
+      "link": "https://coderabbit.ai/blog/engineering-for-autonomous-shipping",
+      "date": "2026-12-17T12:00:00.000Z",
+      "description": "Coding agents write code at machine speed, but most engineering systems still ship at human speed. To ship at agentic speed, teams have to move the basis of trust from the individual engineer to the …"
+    },
     {
       "title": "What happens when coding agents grade their own homework?",
       "link": "https://coderabbit.ai/blog/coding-agents-grade-their-own-homework",

@@ -1,7 +1,13 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-17T11:20:47.606Z",
+  "fetched_at": "2026-12-18T10:53:18.315Z",
   "items": [
+    {
+      "title": "Building a CLI for coding agents",
+      "link": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+      "date": "2026-12-18T01:36:49.000Z",
+      "description": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API."
+    },
     {
       "title": "How we built raven-1 to evaluate million-token agent trajectories",
       "link": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",

@@ -1,7 +1,13 @@
 {
   "source": "Mistral AI",
-  "fetched_at": "2026-12-17T11:20:47.606Z",
+  "fetched_at": "2026-12-18T10:53:18.315Z",
   "items": [
+    {
+      "title": "Mistral 5. Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "date": "2026-12-17T12:00:06.000Z",
+      "description": ""
+    },
     {
       "title": "Introducing Mistral Crash Dynamics.",
       "link": "https://mistral.ai/news/mistral-crash-dynamics/",

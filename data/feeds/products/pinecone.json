@@ -1,12 +1,48 @@
 {
   "source": "Pinecone",
-  "fetched_at": "2026-12-17T11:20:47.606Z",
+  "fetched_at": "2026-12-18T10:53:18.315Z",
   "items": [
+    {
+      "title": "Naughty, Nice, and Next: 2026 recap and 2027 predictions",
+      "link": "https://www.pinecone.io/blog/naughty-nice-next-2026/",
+      "date": "2026-12-17T18:00:00.000Z",
+      "description": "What worked, what went wrong, and what comes next for AI in 2026, plus Pinecone's predictions for 2027 and why company knowledge is the durable advantage."
+    },
+    {
+      "title": "pg_pinecone v0.15.0: Speed Up, Memory Down!",
+      "link": "https://www.pinecone.io/blog/pg-pinecone-v0-15/",
+      "date": "2026-12-17T16:00:00.000Z",
+      "description": "pg_pinecone v0.15.0 builds vector indexes on large Postgres tables with 1/20th the memory, plus faster filtered search and support for coding agents."
+    },
+    {
+      "title": "How to build semantic code search for coding agents",
+      "link": "https://www.pinecone.io/learn/code-search/",
+      "date": "2026-12-16T16:00:00.000Z",
+      "description": "Chunk code along its syntax tree, embed each function, and keep BM25 for exact names. One Pinecone index finds code by name and by behavior."
+    },
+    {
+      "title": "How to build e-commerce product search with hybrid search",
+      "link": "https://www.pinecone.io/learn/product-search/",
+      "date": "2026-12-16T16:00:00.000Z",
+      "description": "Combine BM25 keyword search and semantic search in one Pinecone index, merge with reciprocal rank fusion and rerank. SKU, brand and typo queries all work."
+    },
+    {
+      "title": "Best multi-tenant vector databases in 2027",
+      "link": "https://www.pinecone.io/compare/best-vector-databases-for-multi-tenant-apps/",
+      "date": "2026-12-16T12:00:00.000Z",
+      "description": "Pinecone, pg_pinecone, pgvector, Qdrant, Weaviate, and Milvus compared on tenant isolation, tenant limits, queries across tenants, and deletion."
+    },
     {
       "title": "How Unblocked Scaled Search 10x for Developers and AI Agents and Made It 2x Faster for a Fortune 100 Customer with Pinecone",
       "link": "https://www.pinecone.io/customers/unblocked/",
       "date": "2026-12-16T00:00:00.000Z",
       "description": "Discover how Unblocked scaled search 10x for developers and AI agents, achieved 2x faster search for a Fortune 100 customer, and reduced costs using Pinecone."
+    },
+    {
+      "title": "Best vector databases in 2027: how to choose",
+      "link": "https://www.pinecone.io/compare/best-vector-databases/",
+      "date": "2026-12-16T00:00:00.000Z",
+      "description": "Our 2027 picks: Pinecone overall, pg_pinecone for Postgres. How pgvector, Qdrant, Milvus, OpenSearch, and 8 more compare on filters, scale, and hybrid search."
     },
     {
       "title": "Always Warm: Disk Caching that Eliminates Cold Starts",
