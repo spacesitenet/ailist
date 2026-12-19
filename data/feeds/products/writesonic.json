@@ -1,7 +1,13 @@
 {
   "source": "Writesonic",
-  "fetched_at": "2026-12-18T10:53:18.315Z",
+  "fetched_at": "2026-12-19T10:24:41.449Z",
   "items": [
+    {
+      "title": "AthenaHQ vs. AirOps: Which AI Search Platform Fits You?",
+      "link": "https://writesonic.com/blog/athena-vs-airops",
+      "date": "2026-12-18T15:00:00.000Z",
+      "description": "AthenaHQ shows where you're losing AI visibility. AirOps ships content fixes at scale. Compare engines, pricing, and setup to pick the right one."
+    },
     {
       "title": "The AI Search Prompt Framework: How To Choose Prompts",
       "link": "https://writesonic.com/blog/ai-search-prompt-framework",

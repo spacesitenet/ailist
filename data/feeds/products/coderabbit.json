@@ -1,7 +1,13 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-12-18T10:53:18.315Z",
+  "fetched_at": "2026-12-19T10:24:41.449Z",
   "items": [
+    {
+      "title": "We went 28x - Building Trust while Shipping Fast",
+      "link": "https://coderabbit.ai/blog/we-went-28x-building-trust-while-shipping-fast",
+      "date": "2026-12-18T12:00:00.000Z",
+      "description": "What going from about 350 PRs a week to over 10,000 taught me about fear, bottlenecks, and why a boring on-call channel is the best metric I have."
+    },
     {
       "title": "Engineering for Autonomous Shipping",
       "link": "https://coderabbit.ai/blog/engineering-for-autonomous-shipping",

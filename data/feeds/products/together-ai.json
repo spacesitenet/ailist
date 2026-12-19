@@ -1,7 +1,13 @@
 {
   "source": "Together AI",
-  "fetched_at": "2026-12-18T10:53:18.315Z",
+  "fetched_at": "2026-12-19T10:24:41.449Z",
   "items": [
+    {
+      "title": "Multi-cluster is where you start, not where you end up",
+      "link": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+      "date": "2026-12-18T00:00:00.000Z",
+      "description": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue."
+    },
     {
       "title": "Multi-teacher on-policy distillation (MOPD)",
       "link": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
