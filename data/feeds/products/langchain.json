@@ -1,7 +1,13 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-19T10:24:41.449Z",
+  "fetched_at": "2026-12-20T10:30:13.497Z",
   "items": [
+    {
+      "title": "Patterns for building persistent agents",
+      "link": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "date": "2026-12-19T17:04:47.000Z",
+      "description": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up."
+    },
     {
       "title": "Building a CLI for coding agents",
       "link": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
