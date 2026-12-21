@@ -1,7 +1,13 @@
 {
   "source": "Writesonic",
-  "fetched_at": "2026-12-20T10:30:13.497Z",
+  "fetched_at": "2026-12-21T12:27:51.303Z",
   "items": [
+    {
+      "title": "Your AI Visibility Data Is Only As Good As Your Setup",
+      "link": "https://writesonic.com/blog/ai-visibility-data-setup",
+      "date": "2026-12-21T11:06:46.000Z",
+      "description": "New to AI visibility tracking? These five setup mistakes skew your first report. See why they happen and how to get a baseline you can trust."
+    },
     {
       "title": "AthenaHQ vs. AirOps: Which AI Search Platform Fits You?",
       "link": "https://writesonic.com/blog/athena-vs-airops",
