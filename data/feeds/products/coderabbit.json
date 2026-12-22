@@ -1,7 +1,19 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-12-21T12:27:51.303Z",
+  "fetched_at": "2026-12-22T12:18:29.090Z",
   "items": [
+    {
+      "title": "Claude Opus 5.6 and Sonnet 5.6 for code review: Low effort is the new xHigh",
+      "link": "https://coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review",
+      "date": "2026-12-21T17:00:00.000Z",
+      "description": "We tested Claude Opus 5.6 and Sonnet 5.6 for AI code review against Claude 5.5, GPT-6.2 Sol, GPT-6.3 Astra and GPT-6.1 Terra. At Low effort, both new models caught more bugs than their Claude 5.5 cou…"
+    },
+    {
+      "title": "Not Every Pull Request Needs a Human: Inside Risk-Based Auto-Approvals",
+      "link": "https://coderabbit.ai/blog/not-every-pull-request-needs-a-human",
+      "date": "2026-12-21T12:00:00.000Z",
+      "description": "CodeRabbit can approve low-risk pull requests while people review the rest. Here’s how to roll out Automatic Approvals, set risk limits and overrides, and decide when to adjust them."
+    },
     {
       "title": "We went 28x - Building Trust while Shipping Fast",
       "link": "https://coderabbit.ai/blog/we-went-28x-building-trust-while-shipping-fast",
