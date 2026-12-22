@@ -1,0 +1,89 @@
+name: "SpokesX"
+slug: "spokesx"
+description: "AI spokesperson video creation and marketing workspace with reusable AIGC actors, Spokesperson and Prompt video modes, pre-run credit quotes, pre-publish review, direct MP4 downloads, and six free no-signup video planning tools."
+website: "https://www.spokesx.com"
+year_founded: 2026
+headquarters: []
+open_source: false
+license: null
+source_code_url: null
+rss_feed_url: "https://www.spokesx.com/feed.xml"
+has_api: false
+developer_portal_url: null
+has_cli: false
+has_mcp: false
+has_sso: false
+has_saml: false
+self_signup: true
+discontinued: false
+categories:
+  - "Video"
+  - "Marketing"
+platforms:
+  - "Web"
+models:
+  -
+    delivery: "cloud"
+    free_trial: false
+    pricing_available: true
+    has_freemium: false
+    pricing:
+      -
+        name: "Starter (10,000 credits/mo)"
+        payment_model: "subscription"
+        billing_basis: "flat_rate"
+        monthly: 49
+        yearly: 420
+        included_units: 10000
+      -
+        name: "Pro (20,000 credits/mo)"
+        payment_model: "subscription"
+        billing_basis: "flat_rate"
+        monthly: 99
+        yearly: 828
+        included_units: 20000
+      -
+        name: "Scale 50K (50K-300K credits/mo tiers)"
+        payment_model: "subscription"
+        billing_basis: "flat_rate"
+        monthly: 249
+        yearly: 2088
+        included_units: 50000
+stats: {}
+compliance:
+  soc2: false
+  iso27001: false
+  hipaa: false
+  cra: false
+  fedramp: false
+notes:
+  - "Studio AI video and image generation requires a paid recurring USD workspace plan starting at 49 USD/month (420 USD/year); there is no free video rendering tier."
+  - "Provides 6 free, no-signup browser planning and pre-publish QA tools at https://www.spokesx.com/tools (credit calculator, spokesperson script timer, 9:16 safe-zone checker, production cost calculator, disclosure compliance checklist, and hook/CTA A/B test matrix planner)."
+  - "Exact credit cost per generation depends on model, resolution, aspect ratio, and duration, and is quoted before generation."
+  - "Does not currently offer a public developer REST API or MCP server; social publishing integrations (TikTok, YouTube, Instagram) are in limited testing while direct local MP4 download is available on all paid plans."
+  - "Facts verified against https://www.spokesx.com/pricing and https://www.spokesx.com/llms.txt in December 2026."
+features:
+  - "Brand spaces and structured Brand profiles with reusable product assets"
+  - "Reusable AIGC spokesperson actors with consistent faces, appearances, and voices across campaigns"
+  - "Spokesperson script-to-video mode and Prompt-based AI video/image creation (Seedance, Veo, Nano Banana 2)"
+  - "SpokesX Agent for campaign planning, script drafting, and video design"
+  - "Pre-run exact credit cost quotes and pending-task credit recovery controls"
+  - "Pre-publish review checklist and direct local MP4 video export without mandatory social connection"
+  - "Six free no-signup browser video planning and pre-publish compliance tools"
+integrations:
+  - "TikTok (limited testing)"
+  - "YouTube (limited testing)"
+  - "Instagram (pilot)"
+target_audience:
+  - "Solo founders and indie SaaS makers"
+  - "DTC and e-commerce marketing teams"
+  - "Multi-brand performance and creative agencies"
+deployment_options:
+  - "Cloud"
+support_channels:
+  - "Email"
+  - "Documentation"
+languages:
+  - "English"
+screenshots: []
+last_verified: "2026-12"
