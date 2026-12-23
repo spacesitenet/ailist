@@ -1,7 +1,31 @@
 {
   "source": "Pinecone",
-  "fetched_at": "2026-12-22T12:18:29.090Z",
+  "fetched_at": "2026-12-23T11:55:36.115Z",
   "items": [
+    {
+      "title": "How to enforce tenant isolation in an AI agent",
+      "link": "https://www.pinecone.io/learn/ai-agent-tenant-isolation/",
+      "date": "2026-12-23T16:00:00.000Z",
+      "description": "Tenant isolation keeps an AI agent from showing one customer's data to another. Bind its search tool to the signed-in customer and give each one a namespace."
+    },
+    {
+      "title": "How to build a RAG chatbot for your company docs",
+      "link": "https://www.pinecone.io/learn/rag-chatbot-company-docs/",
+      "date": "2026-12-23T16:00:00.000Z",
+      "description": "A RAG chatbot answers from your docs only when search finds the right page. On 642 test questions, Pinecone search by meaning beat Postgres full-text search."
+    },
+    {
+      "title": "How to build AI agent memory with Pinecone",
+      "link": "https://www.pinecone.io/learn/ai-agent-memory/",
+      "date": "2026-12-23T16:00:00.000Z",
+      "description": "Agent memory lets an AI agent recall what a customer said in past sessions. Store each customer's messages in a Pinecone namespace and recall them by meaning."
+    },
+    {
+      "title": "Why pgvector gets slow as your table grows",
+      "link": "https://www.pinecone.io/learn/pgvector-slow-large-tables/",
+      "date": "2026-12-23T16:00:00.000Z",
+      "description": "A pgvector HNSW index must stay in memory to be fast. It grows with every row. Switch to pg_pinecone's much smaller index without changing your SQL."
+    },
     {
       "title": "Naughty, Nice, and Next: 2026 recap and 2027 predictions",
       "link": "https://www.pinecone.io/blog/naughty-nice-next-2026/",

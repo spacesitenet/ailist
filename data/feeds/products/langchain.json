@@ -1,7 +1,13 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-22T12:18:29.090Z",
+  "fetched_at": "2026-12-23T11:55:36.115Z",
   "items": [
+    {
+      "title": "How to Build a Company Coding Agent with LangSmith",
+      "link": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "date": "2026-12-22T22:56:20.000Z",
+      "description": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval."
+    },
     {
       "title": "Patterns for building persistent agents",
       "link": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",

@@ -1,7 +1,13 @@
 {
   "source": "Mistral AI",
-  "fetched_at": "2026-12-22T12:18:29.090Z",
+  "fetched_at": "2026-12-23T11:55:36.115Z",
   "items": [
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "date": "2026-12-22T12:00:42.000Z",
+      "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
+    },
     {
       "title": "Mistral 5. Nano and Flash",
       "link": "https://mistral.ai/news/mistral-5/",
