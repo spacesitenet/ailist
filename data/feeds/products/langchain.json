@@ -1,7 +1,25 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-23T11:55:36.115Z",
+  "fetched_at": "2026-12-24T12:00:31.922Z",
   "items": [
+    {
+      "title": "Everything You Need to Take an Agent to Production",
+      "link": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+      "date": "2026-12-23T18:32:38.000Z",
+      "description": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for."
+    },
+    {
+      "title": "What classic machine learning finds in your eval scores",
+      "link": "https://www.langchain.com/blog/machine-learning-eval-scores",
+      "date": "2026-12-23T18:18:54.000Z",
+      "description": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test."
+    },
+    {
+      "title": "How current models misbehave",
+      "link": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "date": "2026-12-23T18:07:52.000Z",
+      "description": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out."
+    },
     {
       "title": "How to Build a Company Coding Agent with LangSmith",
       "link": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
