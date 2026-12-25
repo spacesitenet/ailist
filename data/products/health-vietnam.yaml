@@ -1,0 +1,79 @@
+name: "Health Vietnam"
+slug: "health-vietnam"
+description: "Multilingual evidence-based health reference directory across 15 languages (8 live site editions and 7 gateway locales), paired with 41 browser-private clinical calculators, 5 installable AI agent skills (SKILL.md), an OpenAPI 3.1 REST API, and a zero-auth Streamable HTTP Remote MCP server."
+website: "https://healthvietnam.com/en/tools"
+year_founded: 2013
+headquarters:
+  - "Vietnam"
+open_source: false
+license: "CC-BY-4.0"
+source_code_url: "https://github.com/healthvietnam/healthvietnam.com"
+rss_feed_url: "https://healthvietnam.com/en/feed.xml"
+has_api: true
+developer_portal_url: "https://healthvietnam.com/en/ai-agent"
+has_cli: false
+has_mcp: true
+has_sso: false
+has_saml: false
+self_signup: false
+discontinued: false
+categories:
+  - "Research"
+  - "Education"
+platforms:
+  - "Web"
+  - "API"
+  - "MCP"
+models:
+  -
+    delivery: "cloud"
+    free_trial: false
+    pricing_available: false
+    has_freemium: false
+    pricing:
+      -
+        name: "Free Public Access"
+        payment_model: "free"
+        billing_basis: "flat_rate"
+        monthly: 0
+        yearly: 0
+stats: {}
+compliance:
+  soc2: false
+  iso27001: false
+  hipaa: false
+  cra: false
+  fedramp: false
+notes:
+  - "All 5 Agent Skills (SKILL.md), prompts, Cursor rule, and directory corpus are licensed under CC BY 4.0 on GitHub; the hosted web calculators and Remote MCP server are free public services with no account, signup, or API key required. Informational and educational only, not diagnostic."
+features:
+  - "41 free browser-private clinical calculators and screeners (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c ADAG, lipids, PREVENT cardio risk)"
+  - "Zero-auth Remote Streamable HTTP MCP server (https://healthvietnam.com/mcp) exposing 5 read-only clinical tools and 37 stateless calculators"
+  - "5 installable pure-Markdown SKILL.md agent skills and Claude Code plugin marketplace"
+  - "OpenAPI 3.1 REST API (/openapi.json, /api/search.json, /api/graph.json, /api/tools/calculate)"
+  - "15-language medical reference directory (8 live web editions + 7 gateway locales, 28 specialties, 961 A-Z topics)"
+integrations:
+  - "Claude Code"
+  - "Claude Desktop"
+  - "Cursor"
+  - "VS Code"
+  - "Windsurf"
+  - "Antigravity"
+target_audience:
+  - "AI agent builders"
+  - "Healthcare researchers"
+  - "General public"
+deployment_options:
+  - "Cloud"
+support_channels: []
+languages:
+  - "Vietnamese"
+  - "English"
+  - "Chinese"
+  - "Thai"
+  - "Indonesian"
+  - "Lao"
+  - "Khmer"
+  - "Burmese"
+screenshots: []
+last_verified: "2026-12"
