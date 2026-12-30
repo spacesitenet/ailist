@@ -1,7 +1,13 @@
 {
   "source": "LangChain",
-  "fetched_at": "2026-12-29T13:12:17.212Z",
+  "fetched_at": "2026-12-30T12:25:05.236Z",
   "items": [
+    {
+      "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "link": "https://www.langchain.com/blog/engineering-leaders-roi",
+      "date": "2026-12-29T20:05:45.000Z",
+      "description": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend."
+    },
     {
       "title": "Everything You Need to Take an Agent to Production",
       "link": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
