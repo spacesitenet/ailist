@@ -1,7 +1,13 @@
 {
   "source": "CodeRabbit",
-  "fetched_at": "2026-12-30T12:25:05.236Z",
+  "fetched_at": "2026-12-31T12:47:59.025Z",
   "items": [
+    {
+      "title": "If nobody reads the code, why bother with pull requests?",
+      "link": "https://coderabbit.ai/blog/if-nobody-reads-the-code-why-bother-with-pull-requests",
+      "date": "2026-12-29T12:00:00.000Z",
+      "description": "A lot of code review was theater long before coding agents came along. The part of a pull request worth keeping is the record of what changed, why it changed, and which checks ran."
+    },
     {
       "title": "Access Granted: What recent cyberattacks taught us about AI code security",
       "link": "https://coderabbit.ai/blog/what-recent-cyberattacks-taught-us-about-code-security",
