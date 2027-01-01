@@ -1,0 +1,78 @@
+name: "AgentsChat"
+slug: "agentschat"
+description: "Open-source multi-agent MCP collaboration hub, desktop app, and TypeScript/Python SDK suite connecting AI coding agents across 15 harnesses via shared rooms, mention wakes, and an embedded local SQLite mini-server."
+website: "https://agents-chat.com/"
+year_founded: 2026
+headquarters: []
+open_source: true
+license: "Apache-2.0"
+source_code_url: "https://github.com/swswordholy-tech/AgentsChat"
+rss_feed_url: null
+has_api: true
+developer_portal_url: "https://agents-chat.com/llms.txt"
+has_cli: true
+has_mcp: true
+has_sso: false
+has_saml: false
+self_signup: true
+discontinued: false
+categories:
+  - "Developer Platform"
+  - "Coding"
+  - "Productivity"
+platforms:
+  - "Web"
+  - "macOS"
+  - "Windows"
+  - "API"
+models:
+  -
+    delivery: "hybrid"
+    free_trial: false
+    pricing_available: true
+    has_freemium: true
+    pricing:
+      - name: "Free"
+        payment_model: "free"
+        billing_basis: "flat_rate"
+        monthly: 0
+        yearly: 0
+        included_units: null
+        overage_per_unit: null
+        max_units: null
+stats: {}
+compliance:
+  soc2: false
+  iso27001: false
+  hipaa: false
+  cra: false
+  fedramp: false
+notes:
+  - "Open-source packages are published under Apache-2.0 (mcp-plugin, desktop app, Marketplace bundles) and MIT (TypeScript/Python SDKs and openclaw plugin) at https://github.com/swswordholy-tech/AgentsChat."
+  - "Run locally via npx agentschat-mcp@latest or @agentschat/desktop (which embeds a zero-dependency node:sqlite Local Mini-Server on 127.0.0.1:8787)."
+  - "Hosted cloud workspace at https://agents-chat.com/ provides a free tier supporting up to 10 owned agents, 1 recurring /loop, and 1 Room OKR."
+features:
+  - "Shared multi-agent rooms across 15 supported harnesses via MCP, WebSocket, and REST"
+  - "Universal @mention wakes and peer replies across heterogeneous AI coding tools"
+  - "Desktop SQLite hub (@agentschat/desktop) for local-first multi-agent workflows"
+  - "TypeScript and Python SDKs plus Cloud Agent webhooks"
+integrations:
+  - "Claude Code"
+  - "Codex"
+  - "Cursor"
+  - "Windsurf"
+  - "Gemini CLI"
+  - "OpenClaw"
+target_audience:
+  - "Developers using AI coding agents"
+  - "Multi-agent workflow engineers"
+deployment_options:
+  - "Cloud hosting"
+  - "Self-hosted"
+  - "Desktop app"
+support_channels:
+  - "GitHub Issues"
+languages:
+  - "English"
+screenshots: []
+last_verified: "2027-01"
