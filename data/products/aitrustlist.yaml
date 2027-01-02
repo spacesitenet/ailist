@@ -1,0 +1,65 @@
+name: "AITrustList"
+slug: "aitrustlist"
+description: "AI tools directory ranked by estimated monthly traffic, with lifetime deal tracking and named editor reviews."
+website: "https://aitrustlist.com/"
+year_founded: 2025
+headquarters:
+  - "United Kingdom"
+open_source: false
+license: null
+source_code_url: null
+rss_feed_url: null
+has_api: false
+developer_portal_url: null
+has_cli: false
+has_mcp: false
+has_sso: false
+has_saml: false
+self_signup: true
+discontinued: false
+categories:
+  - "Search"
+  - "Productivity"
+platforms:
+  - "Web"
+models:
+  -
+    delivery: "cloud"
+    free_trial: false
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+stats: {}
+compliance:
+  soc2: false
+  iso27001: false
+  hipaa: false
+  cra: false
+  fedramp: false
+notes:
+  - "Browsing is free and public; no account is needed to browse the directory."
+  - "Listings are ranked by estimated monthly web traffic taken from a third-party traffic panel, so the order of tools reflects observed usage rather than paid placement."
+  - "Discount and deal postings are tracked and kept up to date for the lifetime of each offer."
+  - "Every entry carries a named editor's pros and cons together with the date the entry was last verified."
+  - "Sponsored placements are labelled as sponsored."
+  - "Operated by Crownbyte LTD, United Kingdom."
+features:
+  - "Browse AI tools by category without creating an account"
+  - "Traffic-ranked listings so widely used tools appear first"
+  - "Deal tracking with the offer validity kept current"
+  - "Named editor's pros and cons plus a last-verified date on each entry"
+  - "Sponsored placements clearly labelled as sponsored"
+  - "Entry pages written as structured pages that AI search engines can read"
+integrations: []
+target_audience:
+  - "People choosing between AI tools for a specific task"
+  - "Teams tracking AI software subscriptions and renewals"
+  - "Buyers looking for free or discounted AI software"
+deployment_options:
+  - "Cloud"
+support_channels:
+  - "Email"
+languages:
+  - "English"
+screenshots: []
+last_verified: "2026-12"
